@@ -11,4 +11,7 @@ public class Cliente {
 		this.nome = nome;
 	}
 
+	public void listarClientes(){
+
+	}
 }
